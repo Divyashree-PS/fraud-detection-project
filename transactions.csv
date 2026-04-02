@@ -1,0 +1,38 @@
+amount,merchant,result
+2000,amazon,0
+90000,xyzshop,1
+90000,xyzshop,1
+90000,xyzshop,1
+30000,flipkart,0
+30000,flipkart,0
+70000,myntra,1
+70000,myntra,1
+30000,flipkart,0
+70000,random,1
+10000,know,0
+100000,known,1
+100,Unfamiliar Merchant,1
+100,Unfamiliar Merchant,0
+100,Unfamiliar Merchant,1
+100,Unfamiliar Merchant,0
+100,Unfamiliar Merchant,1
+100,Unfamiliar Merchant,0
+100,Unfamiliar Merchant,0
+1000,Unfamiliar Merchant,0
+10000,Unfamiliar Merchant,0
+100000,Unfamiliar Merchant,1
+1000000,Unfamiliar Merchant,1
+10000000,Unfamiliar Merchant,1
+0,Amazon,0
+1000000,Amazon,1
+10000,Unfamiliar Merchant,0
+100000,Unfamiliar Merchant,1
+20000,Unfamiliar Merchant,1
+10000,Unfamiliar Merchant,1
+10000,Known Merchant,1
+10000,Unfamiliar Merchant,1
+10000,Unfamiliar Merchant,1
+100000,Unfamiliar Merchant,1
+10000,Unfamiliar Merchant,1
+10000,Amazon,0
+10000,Amazon,0
